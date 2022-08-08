@@ -51,20 +51,29 @@ Most options here correspond to the same option in Unity's built-in [TextureImpo
 Name of the sub-asset. These fields allow the same variables as in the path patterns explained before. The default is `<name>`, which is the filename of the source image without the extension.
 
 
+#### Wrap Mode
+
+Like in Unity's built-in *TextureImporter*, you can set it per-axis for the U and V coordinates individually.  
+To set both to the same value, you can use the convenient small dropdown at the right.
+
+
 #### Texture Format
 
-Same as in Unity's built-in *TextureImporter*, but only the options below are available.
+Similar to Unity's built-in *TextureImporter*, but only the options below are available.
 
-- **ARGB32**: Uncompressed, 8-bits per channel, color with alpha transparency.
-- **DXT5**: Compressed color with alpha transparency.
+- **RGB Compressed DXT1**: Opaque colors, compressed. 64-bits per 4x4 block of pixels.
+- **ARGB Compressed DXT5**: Colors with alpha transparency, compressed. 128-bits per 4x4 block of pixels.
+- **RGB8**: Opaque colors, uncompressed. 8-bits per channel.
+- **ARGB8**: Colors with alpha transparency, uncompressed. 8-bits per channel.
 
-If you need a different format, or platform-specific overrides, use Unity's built-in importer instead.  
+DXT compression is lossy, but effect is minimized when higher resolutions are downscaled.  
+If you need a different format, quality/platform-specific overrides, or any other feature unavailable here, use Unity's built-in importer instead.  
 Note that HDR and linear/non-sRGB textures aren't supported even when extracting a PNG; in this case, use an image editor like [Krita] to manually export to an EXR file.
 
 
 #### Scale Per Unit and Scale Unit
 
-How many pixels in the sprite correspond to 1 unit in the world. This is the sprite's **Pixels Per Unit** setting when the next field is set to **Absolute Pixels**. Otherwise, the value is relative to the image size.
+How many pixels in the sprite correspond to 1 unit in the world. This is the sprite's **Pixels Per Unit** setting when the unit is set to **Absolute Pixels**. Otherwise, the value is relative to the image size.
 
 - **Absolute Pixels**: Value is the exact amount of **Pixels Per Unit**.
 - **Width|Height Percentage**: Value is **Pixels Per Unit** relative to % of either width or height.  
@@ -77,17 +86,18 @@ How many pixels in the sprite correspond to 1 unit in the world. This is the spr
 
 #### Pivot
 
-Corresponds to the normalized **Custom Pivot** setting, where (0, 0) is bottom left and (1, 1) is top right.
+Corresponds to the normalized **Custom Pivot** setting, where (0, 0) is bottom left and (1, 1) is top right.  
+Use the small dropdown to conveniently set the most common values.
 
 
 Support
 ---
 
-You can report any bugs you happen to find in the [issues] section.
+If you find a bug, you can report it in the [issues] section.
 
 For questions or private conversations, use [Unity Forum].
 
-If you want to check other assets: [Unity Asset Store]
+You may want to also check these other assets: [Unity Asset Store]
 
 
 [preset]: https://docs.unity3d.com/2020.3/Documentation/Manual/Presets.html
