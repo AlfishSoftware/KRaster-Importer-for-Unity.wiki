@@ -1,4 +1,4 @@
-KRA OpenRaster Importer
+KRaster Importer
 ===
 
 With this plugin, any .kra/.krz and .ora files in your project will be recognized as assets.  
@@ -13,7 +13,7 @@ This window defines how to import source images from your project's `Assets` fol
 Select one or more image files in the Project window so that the import settings appear in the Inspector.  
 Enable the desired import method, then click **Apply**.
 
-No import method is enabled by default. If you want, you can select one of the included *OpenRasterImporter* presets (or create your own [preset]) and use the button on the Inspector to set it as the default for the project.
+No import method is enabled by default. If you want, you can select one of the included *KRasterImporter* presets (or create your own [preset]) and use the button on the Inspector to set it as the default for the project.
 
 Note that this importer was designed only for non-HDR sRGB images without animation. For other images, you may need to export using an image editor (such as [Krita]) instead.
 
@@ -104,6 +104,6 @@ You may want to also check these other assets: [Unity Asset Store]
 [Krita]: https://krita.org/
 [TextureImporter]: https://docs.unity3d.com/2020.3/Documentation/Manual/class-TextureImporter.html
 [Sprite Editor]: https://docs.unity3d.com/2020.3/Documentation/Manual/SpriteEditor.html
-[issues]: https://bitbucket.org/alfish/unity.openraster-importer/issues
+[issues]: https://bitbucket.org/alfish/kraster-importer-for-unity/issues
 [Unity Forum]: https://forum.unity.com/members/alfish.1343736/
 [Unity Asset Store]: https://assetstore.unity.com/publishers/30331
