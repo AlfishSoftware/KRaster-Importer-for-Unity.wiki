@@ -28,7 +28,7 @@ For example, if you want to change just the top folder under Assets to "Textures
 - `<root>/Textures/<subpath>/<name>.<ext>.<simple?png:exr>`
 - `<root>/Textures/_auto/<guid>.<simple?png:exr>`
 
-The **Generate File** importation method can use the **External Program Mode** when necessary - for example, when generating a file in any format other than PNG. Install [Krita] and [enable the preference](./KRasterSettings.md) to use this mode. The `<simple?png:exr>` expression at the end will ensure that PNG format is preferred when possible (since it's faster to generate), otherwise (when HDR or linear) EXR is used through the external converter program (Krita).
+The **Generate File** importation method can use the **External Program Mode** when necessary - for example, when generating a file in any format other than PNG. Install [Krita] and [enable the preference](./KRasterSettings.md) to use this mode. The `<simple?png:exr>` expression at the end will ensure that the PNG format is preferred when possible (since it's faster to generate), otherwise (when HDR or linear) EXR is used through the external converter program (Krita). If you have issues with the external converter, make sure that the called program has the correct export settings configured (e.g.: "flatten image" option).
 
 You can also use a different format if desired. Formats natively supported by both Unity and Krita include:
 

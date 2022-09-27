@@ -17,7 +17,8 @@ There are 3 settings that control the external programs called to export files f
 2. **Krita Image Converter**: for images from KRA/KRZ files
 3. **Animation Exporter**: for animations from KRA/KRZ files
 
-It's recommended that the user installs [Krita] and enable the 2nd and 3rd options above. This allows dealing properly with HDR and linear images, animations and KRZ files, as well as converting to formats other than PNG.
+It's recommended that the user installs [Krita] and enable the 2nd and 3rd options above. This allows dealing properly with HDR and linear images, animations and KRZ files, as well as converting to formats other than PNG.  
+**Important**: Krita allows various settings when exporting an image. The command included for Krita picks the last used settings, so if you have compatibility issues, make sure it's set correctly by opening Krita and manually exporting some file, so it can remember the correct settings when being called from the command line. You probably need to enable the **flatten image** option. Also, you might need to close Krita before its converter command can be called.
 
 The Krita command from the 2nd option can also be used on the 1st option, for ORA files. The default command uses [LazPaint] to export from ORA. However, enabling the 1st option should not be necessary at all, unless you really want to convert ORA to a format other than PNG for some reason.
 
