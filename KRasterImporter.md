@@ -43,6 +43,8 @@ You can also use a different format if desired. Formats natively supported by bo
 - **JPEG**: inappropriate for alpha channel and uses lossy compression
 - GIF: inappropriate for alpha channel and uses only 256 colors
 
+You should generally not need to enable **Force Converter**, since the plugin automatically detects when it's better or necessary to use it. However, if you believe a specific image should be using the external converter, but it's using the internal PNG data (and it happens to be wrong), you can force it on just that image.
+
 Note that none of the settings below will be applied to the generated file's import settings. If you want to change the default texture import settings, you can create a custom *TextureImporter* [preset] pattern for a specific folder, according to your use case.
 
 

@@ -7,10 +7,10 @@ Whenever you edit any of those files externally, it will be reimported automatic
 
 Note that this importer works in two modes that can be used interchangeably.
 
-1. **Internal PNG Mode**: Supports only simple sRGB images without animation. Doesn't require installing a separate program.
-2. **External Program Mode** (disabled by default): Calls a command from an image editor (such as [Krita]) to convert files. Required when dealing with HDR, linear or animated files.
+1. **Internal PNG Mode**: Supports only simple images without HDR or animation. Can generate only in PNG format. Fast and doesn't require installing a separate program.
+2. **External Program Mode** (disabled by default): Calls a command from an image editor to convert files. Required when dealing with HDR or animated files, or when converting to formats other than PNG. Recommended for advanced images (e.g., when color space is not sRGB).
 
-If you have Krita installed, you can enable the external mode in the User Preferences for this plugin. The appropriate mode will be chosen automatically to maximize performance on importation.
+If you have [Krita] installed, you can enable the external mode in the User Preferences for this plugin. The appropriate mode will be chosen automatically to maximize performance on importation.
 
 
 Support
