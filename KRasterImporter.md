@@ -25,21 +25,21 @@ Simply hover the mouse on **Generate To** for a tooltip explanation of each vari
 
 For example, if you want to change just the top folder under Assets to "Textures", you could use something like:
 
-- `<root>/Textures/<subpath>/<name>.<ext>.<simple?png:exr>`
-- `<root>/Textures/_auto/<guid>.<simple?png:exr>`
+- `<root>/Textures/<subpath>/<name>.<ext>.<format>`
+- `<root>/Textures/_auto/<guid>.<format>`
 
-The **Generate File** importation method can use the **External Program Mode** when necessary - for example, when generating a file in any format other than PNG. Install [Krita] and [enable the preference](./KRasterSettings.md) to use this mode. The `<simple?png:exr>` expression at the end will ensure that the PNG format is preferred when possible (since it's faster to generate), otherwise (when HDR or linear) EXR is used through the external converter program (Krita). If you have issues with the external converter, make sure that the called program has the correct export settings configured (e.g.: "flatten image" option).
+The **Generate File** importation method can use the **External Program Mode** when necessary - for example, when generating a file in any format other than PNG. Install [Krita] and [enable the preference](./KRasterSettings.md) to use this mode. The `<format>` variable at the end will ensure that `exr` is used only when appropriate (since it requires the external converter program), otherwise `png` is preferred. If you have issues with the external converter, make sure the last used export settings for that format in Krita are right (e.g., "flatten image" option).
 
 You can also use a different format if desired. Formats natively supported by both Unity and Krita include:
 
-- PNG: recommended for simple sRGB images
-- EXR: recommended for HDR and for linear images
-- PSD: supports many features like multi-layer and HDR, but it's proprietary
-- TIFF: supports multi-layer and HDR, but can be heavier
-- TGA: can be heavier
-- BMP: inappropriate for alpha channel, can be heavier
-- JPEG: inappropriate for alpha channel, lossy
-- GIF: inappropriate for alpha channel, only 256 colors
+- **PNG**: recommended for all simple images
+- **EXR**: recommended for linear HDR color images
+- TIFF: used more in printers and scanners
+- PSD: supports many advanced features, but it's proprietary
+- **TGA**: simple format, but it's technically proprietary
+- BMP: inappropriate for alpha channel or for compression
+- **JPEG**: inappropriate for alpha channel and uses lossy compression
+- GIF: inappropriate for alpha channel and uses only 256 colors
 
 Note that none of the settings below will be applied to the generated file's import settings. If you want to change the default texture import settings, you can create a custom *TextureImporter* [preset] pattern for a specific folder, according to your use case.
 
