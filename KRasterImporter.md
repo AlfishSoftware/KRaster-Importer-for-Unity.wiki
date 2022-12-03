@@ -1,7 +1,7 @@
 Source Image Import Settings
 ===
 
-This window defines how to import source images from your project's `Assets` folder into the Unity Editor.  
+This defines how to import source images from your project's "Assets" folder into the Unity Editor.  
 Select one or more image files in the Project window so that the import settings appear in the Inspector.  
 Enable the desired import method, then click **Apply**.
 
