@@ -18,7 +18,7 @@ If you have [Krita] installed, you can enable the external mode in the [User Pre
 Support
 ---
 
-If you find a bug, you can report it in the [Issues] section.
+If you find a bug, you can report it in the [Issue Tracker].
 
 For questions or private conversations, use [Unity Forum].
 
@@ -37,6 +37,6 @@ You may want to also check these other assets: [Unity Asset Store]
 [User Preferences]: ./KRasterSettings.md
 
 [Krita]: https://krita.org/
-[Issues]: https://bitbucket.org/alfish/kraster-importer-for-unity/issues
+[Issue Tracker]: https://bitbucket.org/alfish/kraster-importer-for-unity/issues
 [Unity Forum]: https://forum.unity.com/members/alfish.1343736/
 [Unity Asset Store]: https://assetstore.unity.com/publishers/30331

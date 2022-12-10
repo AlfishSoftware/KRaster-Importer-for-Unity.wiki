@@ -45,7 +45,7 @@ You can also use a different format if desired. Formats natively supported by bo
 
 You should generally not need to enable **Force Converter**, since the plugin automatically detects when it's better or necessary to use it. However, if you believe a specific image should be using the external converter, but it's using the internal PNG data (and it happens to be wrong), you can force it on just that image.
 
-Note that none of the settings below will be applied to the generated file's import settings. If you want to change the default texture import settings, you can create a custom *TextureImporter* [preset] pattern for a specific folder, according to your use case.
+If you want to change the default texture import settings for the generated files, you can create custom *TextureImporter* [preset] patterns for their specific folders, according to your use case.
 
 
 Import Image
@@ -90,7 +90,7 @@ Similar to Unity's built-in *TextureImporter*, but only the options below are av
 - **RGB8 (Uncompressed)**: Opaque colors, uncompressed. 8 bits per channel.
 - **ARGB8 (Uncompressed)**: Colors with alpha transparency, uncompressed. 8 bits per channel.
 
-DXT compression is lossy, but effect is minimized when higher resolutions are downscaled.  
+DXT compression is lossy, but this effect is minimized when higher resolutions are downscaled.  
 If you need a different format, platform-specific overrides, or any other feature unavailable here (including HDR), use Unity's built-in importer instead of this direct importation method. To do so, you can use the external mode to generate a separate EXR file.
 
 
@@ -98,16 +98,16 @@ If you need a different format, platform-specific overrides, or any other featur
 
 What size in the sprite corresponds to 1 unit in the world. This is the sprite's **Pixels Per Unit** setting when the unit is set to **px**. Otherwise, this value will be set relatively to the image size or pixel density (ppi or px/cm) as set in the image editor.
 
-- **% container**: % of width or height, whichever is larger, per world unit.  
-    E.g., when it's 100% containing, then an unscaled image will fit inside a 1x1 world unit square without stretching.
-- **% coverage**: % of width or height, whichever is smaller, per world unit.  
-    E.g., when it's 100% covering, then: if an unscaled image has "portrait" aspect, its width will cover 1 world unit; if it has "landscape" aspect, height will cover 1 unit.
-- **% width**, **% height**: Value is **Pixels Per Unit** relative to % of either width or height.  
-    E.g., 25% width means unscaled sprite width is 4 world units.
 - **px**: Value is the exact amount of **Pixels Per Unit**.  
     E.g., 100px means 100px in the unscaled sprite is 1 world unit.
 - **in**, **cm**: Value is the amount of inches or centimeters per world unit, measured using the image's pixel density value. This allows you to design sprites using these physical units in the image editor.  
     E.g., 100cm means 1 meter in the unscaled sprite is 1 world unit.
+- **% width**, **% height**: Value is **Pixels Per Unit** relative to % of either width or height.  
+    E.g., 25% width means unscaled sprite width is 4 world units.
+- **% container**: % of width or height, whichever is larger, per world unit.  
+    E.g., when it's 100% containing, then an unscaled image will fit inside a 1x1 world unit square without stretching.
+- **% coverage**: % of width or height, whichever is smaller, per world unit.  
+    E.g., when it's 100% covering, then: if an unscaled image has "portrait" aspect, its width will cover 1 world unit; if it has "landscape" aspect, height will cover 1 unit.
 
 
 ### Pivot
