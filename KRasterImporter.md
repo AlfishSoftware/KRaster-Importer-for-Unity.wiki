@@ -19,18 +19,17 @@ You can then select these new texture asset files and import them as normal.
 
 ![Source Image Import Settings in Unity Inspector: Generate File][Figure 1]
 
-The default pattern generates the file on the same folder as the source image. This is usually appropriate for **Image**.  
-For **Animation**, you can use the pattern from the **Generate Animation** preset to put the files for each frame under the same `<name>/` folder.
+The default pattern generates the file on the same folder as the source image. If **Generate File** is set to **Animation**, it will automatically group the files for each frame under the same `<name>/` folder.
 
-Variables (e.g. `<name>`) are used to specify the path pattern generically. This allows you to import many files at once.  
-Simply hover the mouse on **Generate To** for a tooltip explanation of each variable.
+Parameters (e.g. `<name>`) are used to specify the path pattern generically. This allows you to import many files at once.  
+Simply hover the mouse on **Generate To** for a tooltip explanation of each parameter.
 
 For example, if you want to change just the top folder under Assets to "Textures", you could use one of these:
 
 - `<root>/Textures/<subpath>/<name>.<ext>.<format>`
 - `<root>/Textures/_auto/<guid>.<format>`
 
-The **Generate File** importation method can use the **External Program Mode** when necessary - for example, when generating a file in any format other than PNG. Install [Krita] and [enable the preference] to use this mode. The `<format>` variable at the end will ensure that `exr` is used only when appropriate (since it requires the external converter program), otherwise `png` is preferred. If you have issues with the external converter, make sure the last used export settings for that format in Krita are right (e.g., "flatten image" option).
+The **Generate File** importation method can use the **External Program Mode** when necessary - for example, when generating a file in any format other than PNG. Install [Krita] and [enable the preference] to use this mode. The `<format>` parameter at the end will ensure that `exr` is used only when appropriate (since it requires the external converter program), otherwise `png` is preferred. If you have issues with the external converter, make sure the last used export settings for that format in Krita are right (e.g., "flatten image" option).
 
 You can also use a different format if desired. Formats natively supported by both Unity and Krita include:
 
@@ -43,7 +42,7 @@ You can also use a different format if desired. Formats natively supported by bo
 - **JPEG**: inappropriate for alpha channel and uses lossy compression
 - GIF: inappropriate for alpha channel and uses only 256 colors
 
-You should generally not need to enable **Force Converter**, since the plugin automatically detects when it's better or necessary to use it. However, if you believe a specific image should be using the external converter, but it's using the internal PNG data (and it happens to be wrong), you can force it on just that image.
+You should generally leave **Generation Mode** in **Automatic**, so the plugin automatically detects whether it should use **Internal PNG Mode** or **External Program Mode**. However, if you believe a specific file should be using a different mode, you can force it on just that file.
 
 If you want to change the default texture import settings for the generated files, you can create custom *TextureImporter* [preset] patterns for their specific folders, according to your use case.
 
@@ -51,18 +50,15 @@ If you want to change the default texture import settings for the generated file
 Import Image
 ---
 
-You might prefer to import textures and sprites directly as sub-assets. Only single sprite mode is supported at the moment.
+You might prefer to import textures and sprites directly as sub-assets. To do so, set the **Import Image** field. When it's set to **Texture 2D**, you can also import sprites by setting **Sprite Mode**.
+
+Only single sprite mode is supported at the moment. The sub-assets will have the same name as the source image file.
 
 This direct importation method has less options than the built-in importer, but, on the other hand, you may prefer its convenience of grouping assets together. It uses the **Internal PNG Mode**, which reads the flattened PNG data (merged image) as it was rendered by the image editor. It's fast and doesn't require installing any separate program.
 
 Most options here correspond to the same option in Unity's built-in [Texture Importer] or [Sprite Editor], so only differences will be explained below.
 
 ![Source Image Import Settings in Unity Inspector: Import Image - Sprite][Figure 2]
-
-
-### Texture Name, Sprite Name
-
-Name of the sub-asset. These fields allow the same variables as in the path patterns explained before. The default is `<name>`, which is the filename of the source image without the extension.
 
 
 ### sRGB (Color Texture)
@@ -78,42 +74,47 @@ Leave it enabled unless you're using the alpha channel for something other than 
 ### Wrap Mode
 
 Like in Unity's built-in *TextureImporter*, you can set it per-axis for the U and V coordinates individually.  
-To set both to the same value, you can use the convenient small dropdown at the right.
+To set both to the same value, you can use the convenient little dropdown at the right.
 
 
 ### Texture Format
 
 Similar to Unity's built-in *TextureImporter*, but only the options below are available.
 
-- **DXT1 (Compressed RGB)**: Opaque colors, compressed. 64 bits per 4x4 block of pixels.
-- **DXT5 (Compressed ARGB)**: Colors with alpha transparency, compressed. 128 bits per 4x4 block of pixels.
+- **DXT1|BC1 (Compressed RGB)**: Opaque colors, compressed. 64 bits per 4x4 block of pixels.
+- **DXT5|BC3 (Compressed ARGB)**: Colors with alpha channel, compressed. 128 bits per 4x4 block of pixels.
 - **RGB8 (Uncompressed)**: Opaque colors, uncompressed. 8 bits per channel.
-- **ARGB8 (Uncompressed)**: Colors with alpha transparency, uncompressed. 8 bits per channel.
+- **ARGB8 (Uncompressed)**: Colors with alpha channel, uncompressed. 8 bits per channel.
 
 DXT compression is lossy, but this effect is minimized when higher resolutions are downscaled.  
-If you need a different format, platform-specific overrides, or any other feature unavailable here (including HDR), use Unity's built-in importer instead of this direct importation method. To do so, you can use the external mode to generate a separate EXR file.
+If you need a different format, platform-specific overrides, or any other feature unavailable here (including HDR), generate a separate file and use Unity's built-in importer instead of this direct importation method. Only in external mode you can create EXR files.
+
+
+### Margin
+
+Amount of space around the whole image to ignore when creating sprites. This works like a cropping operation.
 
 
 ### World Unit
 
-What size in the sprite corresponds to 1 unit in the world. This is the sprite's **Pixels Per Unit** setting when the unit is set to **px**. Otherwise, this value will be set relatively to the image size or pixel density (ppi or px/cm) as set in the image editor.
+What size in the sprite corresponds to 1 unit in the world. This is the sprite's **Pixels Per Unit** setting when the unit is set to **px**. Otherwise, this value will be set relatively to full image size (regardless of margin) or to pixel density (ppi or px/cm) as set in the image editor.
 
 - **px**: Value is the exact amount of **Pixels Per Unit**.  
     E.g., 100px means 100px in the unscaled sprite is 1 world unit.
 - **in**, **cm**: Value is the amount of inches or centimeters per world unit, measured using the image's pixel density value. This allows you to design sprites using these physical units in the image editor.  
     E.g., 100cm means 1 meter in the unscaled sprite is 1 world unit.
-- **% width**, **% height**: Value is **Pixels Per Unit** relative to % of either width or height.  
-    E.g., 25% width means unscaled sprite width is 4 world units.
-- **% container**: % of width or height, whichever is larger, per world unit.  
-    E.g., when it's 100% containing, then an unscaled image will fit inside a 1x1 world unit square without stretching.
-- **% coverage**: % of width or height, whichever is smaller, per world unit.  
-    E.g., when it's 100% covering, then: if an unscaled image has "portrait" aspect, its width will cover 1 world unit; if it has "landscape" aspect, height will cover 1 unit.
+- **% width**, **% height**: Value is **Pixels Per Unit** relative to % of either width or height of full image.  
+    E.g., 25% width means unscaled sprite width is 4 world units (if sprite is full image without margin).
+- **% container**: % of width or height of full image, whichever is larger, per world unit.  
+    E.g., when it's 100% containing, then an unscaled full image will fit inside a 1x1 world unit square without stretching.
+- **% coverage**: % of width or height of full image, whichever is smaller, per world unit.  
+    E.g., when it's 100% covering, then: if an unscaled image has "portrait" aspect, its full width will cover 1 world unit; if it has "landscape" aspect, full height will cover 1 unit.
 
 
 ### Pivot
 
 Corresponds to the normalized **Custom Pivot** setting, where (0, 0) is bottom left and (1, 1) is top right.  
-Use the small dropdown to conveniently set the most common values.
+Use the little dropdown to conveniently set the most common values.
 
 
 Preview Area
