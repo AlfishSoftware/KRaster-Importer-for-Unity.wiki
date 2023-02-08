@@ -35,9 +35,7 @@ The command included for the animation exporter will use Krita to generate each 
 Since importation is synchronous, a timeout is used to kill the process if it takes too long to finish. This time is per file processed. If you have issues with slow conversions being interrupted too early, you may increase this value or use `-1` to disable the timeout.
 
 **`⚠️ Important`**
-:   Due to a bug in Krita (still not fixed as of v5.1.3), **if Krita was already running when called to do the conversion, it will hang forever**. This can cause Unity to freeze during asset (re)importation, until you **close Krita** or the timeout is reached.
-
-You should never enable the "Always Force" option, as it will cause worse performance when importing many files at once. Leave it disabled so that the command is only called when necessary. If you feel like you need to force the external converter on a specific image (if its using the internal PNG data and it happens to be wrong), enable the **Force Converter** option in the [import settings] for that image only.
+:   Due to a bug in Krita (still not fixed as of v5.1.5), **if Krita was already running when called to do the conversion, it will hang forever**. This can cause Unity to freeze during asset (re)importation, until you **close Krita** or the timeout is reached.
 
 **`⚠️ Important`**
 :   Krita allows various settings when exporting an image. When called via command, **Krita picks the last used settings**. If you have compatibility issues, make sure they're set correctly by opening Krita and manually exporting some file, so it can remember the correct settings later, when being called from Unity. You need to enable **Flatten the image** when available. Don't forget to **store alpha channel (transparency)** too.
@@ -46,16 +44,15 @@ You should never enable the "Always Force" option, as it will cause worse perfor
 
 EXR | PNG | TIFF
 -|-|-
-![Recommended Krita export options for EXR](./Krita-export-options-EXR.webp) | ![Recommended Krita export options for PNG](./Krita-export-options-PNG.webp) | ![Recommended Krita export options for TIFF](./Krita-export-options-TIFF.webp)
+![Recommended Krita export options for EXR](./Krita-export-options-EXR.src.webp) | ![Recommended Krita export options for PNG](./Krita-export-options-PNG.src.webp) | ![Recommended Krita export options for TIFF](./Krita-export-options-TIFF.src.webp)
 
 
-[Figure 1]: ./KRasterSettings.webp
+[Figure 1]: ./KRasterSettings.src.webp
 
 ---
 ## [Home](./Home.md)
 
 
-[import settings]: ./KRasterImporter.md
 [inspecting source images]: ./KRasterImporter.md
 
 [Krita]: https://krita.org/
