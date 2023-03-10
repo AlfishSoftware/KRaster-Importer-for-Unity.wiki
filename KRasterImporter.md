@@ -73,21 +73,29 @@ Leave it enabled unless you're using the alpha channel for something other than 
 
 ### Wrap Mode
 
-Like in Unity's built-in *TextureImporter*, you can set it per-axis for the U and V coordinates individually.  
-To set both to the same value, you can use the convenient little dropdown at the right.
+You can set a single value or set it per-axis individually. To show the field for each axis, change the value in the little dropdown at the right. Change the axes to the same value to unify the fields again.
 
 
-### Texture Format
+### Format
 
-Similar to Unity's built-in *TextureImporter*, but only the options below are available.
+Base format for the texture. The actual format will depend on the platform target, subtarget and the compression option.
 
-- **DXT1|BC1 (Compressed RGB)**: Opaque colors, compressed. 64 bits per 4x4 block of pixels.
-- **DXT5|BC3 (Compressed ARGB)**: Colors with alpha channel, compressed. 128 bits per 4x4 block of pixels.
-- **RGB8 (Uncompressed)**: Opaque colors, uncompressed. 8 bits per channel.
-- **ARGB8 (Uncompressed)**: Colors with alpha channel, uncompressed. 8 bits per channel.
+- **Automatic**: Automatically selects an appropriate format. No alpha channel when all pixels are opaque.
+- **RGBA8**: Truecolor + alpha channel. 32bpp.
+- **RGB8**: Opaque truecolor. 24bpp.
+- **RG8**: Red and green channels. 16bpp.
+- **R8**: Red channel. 8bpp.
+- **RGBA4**: 4096 colors + alpha channel. 16bpp.
+- **R5G6B5**: 65536 opaque colors. 16bpp.
 
-DXT compression is lossy, but this effect is minimized when higher resolutions are downscaled.  
 If you need a different format, platform-specific overrides, or any other feature unavailable here (including HDR), generate a separate file and use Unity's built-in importer instead of this direct importation method. Only in external mode you can create EXR files.
+
+
+### Compression
+
+This setting controls both the format used for compression and compression quality. Selecting **None** or **Low Quality** makes assets be imported faster. **High Quality** is slower to compress.
+
+You can also use the **Texture Compression** field in **Asset Import Overrides**, in **Build Settings** to force fast or no compression during development. However, note that changes may only affect future importations, i.e. the **Apply Overrides** button may only cause the built-in texture importer to re-run. After applying the change, if you want to also update all textures from this importer right away, search for `t:SourceImage` in **Project**, select all results and click **Assets** menu > **Reimport**.
 
 
 ### Margin
