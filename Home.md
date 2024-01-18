@@ -7,18 +7,18 @@ Whenever you edit any of those files externally, it will be reimported automatic
 
 ![Imported Source Image Assets in Unity Project Views][Figure 1]
 
-Note that this importer works in two modes that can be used interchangeably.
+Note that this importer works in two modes that can be used interchangeably. The appropriate mode will be chosen automatically to maximize performance on [importation].
 
 1. **Internal PNG Mode**: Supports only simple images without HDR or animation. Can generate only in PNG format. Fast and doesn't require installing a separate program.
 2. **External Program Mode** (disabled by default): Calls a command from an image editor to convert files. Required when dealing with HDR or animated files, or when converting to formats other than PNG. Recommended for advanced images (e.g., when the color space of the source image is not sRGB).
 
-If you have [Krita] installed, you can enable the external mode in the [User Preferences] for this plugin. The appropriate mode will be chosen automatically to maximize performance on [importation].
+If you have [Krita] installed, **enable the external mode in the [User Preferences]** for this plugin.
 
 
 Support
 ---
 
-If you find a bug, you can report it in the [Issue Tracker].  
+If you find a bug, you can report it in the [Issue Tracker] (requires login).  
 For questions or private conversations, use [Unity Discussions].
 
 If you like this, please consider posting a [review].
@@ -27,15 +27,18 @@ You may want to also check these other assets: [Unity Asset Store]
 
 
 [Figure 1]: ./ImportedAssets-Project.src.webp
+[Figure 2]: ./KRaster-Remove.src.webp
 
 ---
 ## [Source Image Import Settings]
 ## [User Preferences]
+## [How to Uninstall]
 
 
 [importation]: ./KRasterImporter.md
 [Source Image Import Settings]: ./KRasterImporter.md
 [User Preferences]: ./KRasterSettings.md
+[How to Uninstall]: ./Uninstalling.md
 
 [Krita]: https://krita.org/
 [Issue Tracker]: https://bitbucket.org/alfish/kraster-importer-for-unity/issues

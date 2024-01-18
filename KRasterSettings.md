@@ -26,7 +26,7 @@ It's prudent to test the command on one file first before doing many importation
 2. **Krita Image Converter**: for images from KRA/KRZ files
 3. **Krita Animation Exporter**: for animations from KRA/KRZ files
 
-It's recommended that the user installs [Krita] and enable the 2nd and 3rd options above. This allows dealing properly with HDR, non-sRGB color spaces, animations and KRZ files. It also allows converting to formats other than PNG.
+**It's recommended that the user installs [Krita] and enable the 2nd and 3rd options above.** This allows dealing properly with HDR, non-sRGB color spaces, animations and KRZ files. It also allows converting to formats other than PNG.
 
 The Krita command from the 2nd option can also be copied to the 1st option, for ORA files. The default command uses [LazPaint] to export from ORA. However, enabling the 1st option should not be necessary at all, unless you really want to convert ORA to a format other than PNG for some reason.
 
