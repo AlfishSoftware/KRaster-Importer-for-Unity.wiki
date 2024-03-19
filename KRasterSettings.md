@@ -26,7 +26,7 @@ It's prudent to test the command on one file first before doing many importation
 2. **Krita Image Converter**: for images from KRA/KRZ files
 3. **Krita Animation Exporter**: for animations from KRA/KRZ files
 
-**It's recommended that the user installs [Krita] and enable the 2nd and 3rd options above.** This allows dealing properly with HDR, non-sRGB color spaces, animations and KRZ files. It also allows converting to formats other than PNG.
+**It's recommended that the user installs [Krita] and enable the 2nd and 3rd options above.** This allows dealing properly with HDR, non-sRGB color spaces, animations and KRZ files. It also allows converting to formats other than PNG and using the manual image converter.
 
 The Krita command from the 2nd option can also be copied to the 1st option, for ORA files. The default command uses [LazPaint] to export from ORA. However, enabling the 1st option should not be necessary at all, unless you really want to convert ORA to a format other than PNG for some reason.
 
@@ -35,7 +35,7 @@ The command included for the animation exporter will use Krita to generate each 
 Since importation is synchronous, a timeout is used to kill the process if it takes too long to finish. This time is per file processed. If you have issues with slow conversions being interrupted too early, you may increase this value or use `-1` to disable the timeout.
 
 **`⚠️ Important`**
-:   Due to a bug in Krita (still not fixed as of v5.1.5), **if Krita was already running when called to do the conversion, it will hang forever**. This can cause Unity to freeze during asset (re)importation, until you **close Krita** or the timeout is reached.
+:   Due to a bug in Krita (still not fixed as of v5.2.2), **if Krita was already running when called to do the conversion, it will hang forever**. This can cause Unity to freeze during asset (re)importation, until you **close Krita** or the timeout is reached.
 
 **`⚠️ Important`**
 :   Krita allows various settings when exporting an image. When called via command, **Krita picks the last used settings**. If you have compatibility issues, make sure they're set correctly by opening Krita and manually exporting some file, so it can remember the correct settings later, when being called from Unity. You need to enable **Flatten the image** when available. Don't forget to **store alpha channel (transparency)** too.

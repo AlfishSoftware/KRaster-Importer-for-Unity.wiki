@@ -31,12 +31,14 @@ You may want to also check these other assets: [Unity Asset Store]
 
 ---
 ## [Source Image Import Settings]
+## [Manual Image Conversion]
 ## [User Preferences]
 ## [How to Uninstall]
 
 
 [importation]: ./KRasterImporter.md
 [Source Image Import Settings]: ./KRasterImporter.md
+[Manual Image Conversion]: ./ImageConverterTool.md
 [User Preferences]: ./KRasterSettings.md
 [How to Uninstall]: ./Uninstalling.md
 
