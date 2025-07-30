@@ -22,11 +22,11 @@ You can then select these new texture asset files and import them as normal.
 The default pattern generates the file on the same folder as the source image. If **Generate File** is set to **Animation**, it will automatically group the files for each frame under the same `<name>/` folder.
 
 Parameters (e.g. `<name>`) are used to specify the path pattern generically. This allows you to import many files at once.  
-Simply hover the mouse on **Generate To** for a tooltip explanation of each parameter.
+Simply hover the mouse on **Generate At/Into** for a tooltip explanation of each parameter.
 
 For example, if you want to change just the top folder under Assets to "Textures", you could use one of these:
 
-- `<root>/Textures/<subpath>/<name>.<ext>.<format>`
+- `<root>/Textures/<subpath>/<name>.<format>`
 - `<root>/Textures/_auto/<guid>.<format>`
 
 The **Generate File** importation method can use the **External Program Mode** when necessary - for example, when generating a file in any format other than PNG. Install [Krita] and [enable the preference] to use this mode. The `<format>` parameter at the end will ensure that `exr` is used only when appropriate (since it requires the external converter program), otherwise `png` is preferred. If you have issues with the external converter, make sure the last used export settings for that format in Krita are right (e.g., "flatten image" option).
@@ -52,9 +52,7 @@ Import Image
 
 You might prefer to import textures and sprites directly as sub-assets. To do so, set the **Import Image** field. When it's set to **Texture 2D**, you can also import sprites by setting **Sprite Mode**.
 
-Only single sprite mode is supported at the moment. The sub-assets will have the same name as the source image file.
-
-This direct importation method has less options than the built-in importer, but, on the other hand, you may prefer its convenience of grouping assets together. It uses the **Internal PNG Mode**, which reads the flattened PNG data (merged image) as it was rendered by the image editor. It's fast and doesn't require installing any separate program.
+This direct importation method doesn't have all the same options as Unity's built-in importer, but, on the other hand, you may prefer its convenience of grouping assets together. It uses the **Internal PNG Mode**, which reads the flattened PNG data (merged image) as it was rendered by the image editor. It's fast and doesn't require installing any separate program.
 
 Most options here correspond to the same option in Unity's built-in [Texture Importer] or [Sprite Editor], so only differences will be explained below.
 
@@ -68,7 +66,7 @@ You probably want this enabled. If you're dealing with linear files, where you w
 
 ### Alpha Is Transparency
 
-Leave it enabled unless you're using the alpha channel for something other than opacity. Note that no color dilation filter is applied; result can be slightly different from the built-in texture importer. If you choose to import as an opaque format (no alpha channel), then this flag controls whether it should put the image over a black background or just discard the alpha channel.
+Leave it enabled unless you're using the alpha channel for something other than opacity. If enabled, a color dilation filter is applied to the RGB channels of fully transparent pixels, which are normally visually ignored, but not in bilinear/trilinear filter modes; this flag fixes outline artifacts in those. If you choose to import as an opaque format (no alpha channel), then this flag controls whether it should put the image over a black background or just discard the alpha channel. It also affects resampling filters and other things.
 
 
 ### Wrap Mode
@@ -169,6 +167,6 @@ The preview area shows info about the source image being inspected:
 [enable the preference]: ./KRasterSettings.md
 
 [Krita]: https://krita.org/
-[preset]: https://docs.unity3d.com/2020.3/Documentation/Manual/Presets.html
-[Texture Importer]: https://docs.unity3d.com/2020.3/Documentation/Manual/class-TextureImporter.html
-[Sprite Editor]: https://docs.unity3d.com/2020.3/Documentation/Manual/SpriteEditor.html
+[preset]: https://docs.unity3d.com/2022.3/Documentation/Manual/Presets.html
+[Texture Importer]: https://docs.unity3d.com/2022.3/Documentation/Manual/class-TextureImporter.html
+[Sprite Editor]: https://docs.unity3d.com/2022.3/Documentation/Manual/SpriteEditor.html

@@ -26,14 +26,14 @@ When done, click **Convert** to make Krita convert the images (make sure Krita i
 ![Example of batch converting images by glob patters in Unity using the advanced image converter tool](./ManualConverter-window-formats.src.webp)
 
 
-### Generate To
+### Generate At
 
-This field is very similar to [the Generate To field in the importer].
+This field is very similar to [the Generate At field in the importer].
 
-Parameters (e.g. `<name>`) are used to specify the path pattern generically for each file matched by the **Sources** field. The default pattern generates the file on the same folder as the source image, changing just the extension suffix. Simply hover the mouse on **Generate To** for a tooltip explanation of each parameter.
+Parameters (e.g. `<name>`) are used to specify the path pattern generically for each file matched by the **Sources** field. The default pattern generates the file on the same folder as the source image, changing just the extension suffix. Simply hover the mouse on **Generate At** for a tooltip explanation of each parameter.
 
 For example, if you want to change just `<dir>` (the top folder under Assets which contains the image) to "Textures", you could use this:  
-`<root>/Textures/<subpath>/<name><suffix>.<format>`
+`<root>/Textures/<subpath>/<name>.<format>`
 
 
 ### Format
@@ -71,6 +71,6 @@ You can also use glob wildcards `?`, `*` and `**`. Picking a folder will add a g
 
 
 [User Preferences]: ./KRasterSettings.md
-[the Generate To field in the importer]: ./KRasterImporter.md#markdown-header-generate-file
+[the Generate At field in the importer]: ./KRasterImporter.md#markdown-header-generate-file
 
 [Krita]: https://krita.org/
