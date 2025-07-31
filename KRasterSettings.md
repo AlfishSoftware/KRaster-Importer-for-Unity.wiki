@@ -49,15 +49,6 @@ Since importation is synchronous, a timeout is used to kill the process if it ta
 **`⚠️ Important`**
 :   Due to [a bug in Krita](https://bitbucket.org/alfish/kraster-importer-for-unity/issues/1) (still not fixed as of v5.2.11), **if Krita was already running when called to do the conversion, it will hang forever**. This can cause Unity to freeze during asset (re)importation, until you **close Krita** or the timeout is reached. To workaround this, **set up a second Krita installation**, separate from what you normally use. For example: on Linux, set up both a Flatpak and a non-Flatpak installation and use one to work and the other for the plugin; on Windows, set up a portable installation for the plugin.
 
-**`⚠️ Important`**
-:   Krita allows various settings when exporting an image. When called via command, **Krita picks the last used settings**. If you have compatibility issues, make sure they're set correctly by opening Krita and manually exporting some file, so it can remember the correct settings later, when being called from Unity. You need to enable **Flatten the image** when available. Don't forget to **store alpha channel (transparency)** too.
-
-**Recommended Krita export settings**:
-
-EXR | PNG | TIFF
--|-|-
-![Recommended Krita export options for EXR](./Krita-export-options-EXR.src.webp) | ![Recommended Krita export options for PNG](./Krita-export-options-PNG.src.webp) | ![Recommended Krita export options for TIFF](./Krita-export-options-TIFF.src.webp)
-
 
 ---
 ## [Home](./Home.md)
