@@ -45,7 +45,7 @@ You can use any image format that Krita supports for exporting. The first ones s
 Tags can help you decide based on the `[Purpose]` and `Disadvantages!` of the format:
 
 - `Opaque!` - *No transparency*. It means the format is inappropriate when you need to store a full opacity (alpha) channel.
-- `LDR!` - *Low Dynamic Range*. It means the format doesn't support HDR, so the color channels are limited to 0.0 ~ 1.0 range.
+- `SDR!` - *Standard Dynamic Range*. It means the format doesn't support HDR, so the color channels are limited to 0.0 ~ 1.0 range.
 - `Lossy!` - *Compression with data loss*. It means the format doesn't support a lossless conversion, so the image quality will likely decrease in some amount.
 - `8bpc!` - *Max 8 bits per channel*. It means the format can't be used when you need deeper colors (e.g., PNG supports up to 16bpc).
 - `256-colors!` - *Max 256 colors*. It means the format uses only 8 bits per pixel, so images are very limited in quality.

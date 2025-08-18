@@ -20,11 +20,11 @@ You can then select these new texture asset files and import them as normal.
 The default pattern generates the file on the same folder as the source image.  
 ![Source Image Import Settings in Unity Inspector: Generate Image](img/Generate-Image.src.webp)
 
-If **Generate File** is set to **Animation**, the default pattern will automatically group the files for each frame under the same `<name>/` folder. Krita will append a frame number suffix to the file name.  
+If **Generate File** is set to **Animation**, the default pattern will group the files for each frame under the same `<name>/` folder and append the frame number suffix to the file name.  
 ![Source Image Import Settings in Unity Inspector: Generate Animation](img/Generate-Animation.src.webp)
 
 Parameters (e.g. `<name>`) are used to specify the path pattern generically. This allows you to import many files at once.  
-Simply hover the mouse on **Generate At/Into** for a tooltip explanation of each parameter.
+Simply hover the mouse on the field for a tooltip explanation of each parameter.
 
 For example, if you want to change just the top folder under Assets to "Textures", you could use one of these:
 
@@ -93,7 +93,7 @@ If zero, there's no maximum size and this is ignored. If non-zero, the largest o
 
 ### Resampling Filter
 
-The filter to use when resizing the texture. Only used during importation, unlike **Filter Mode**, which is used at runtime. By the default [preferences], this operation is performed in the GPU. Filters are sorted from simplest to most complex. The default looks fine in most cases, but you can change it if it fits the image's style better.
+The filter to use when resizing the texture. Only used during importation, unlike **Filter Mode**, which is used at runtime. By the default [preferences], this operation is performed in the GPU. Filters are sorted from simplest to most complex to compute. The default looks fine in most cases, but you can change it if it fits the image's style better.
 
 - **Point (Nearest Neighbor)**: Only uses original colors, without blending. Very fast, but can cause all sorts of artifacts.
 - **Box (Square)**: Merges points within the target box area equally, for fully blocky pixelated jaggies.

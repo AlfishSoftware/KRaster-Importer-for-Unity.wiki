@@ -29,25 +29,18 @@ Do not enable this unless GPU processing has issues for some reason. Parallel op
 External Programs
 ---
 
-This mode is not required if using only simple sRGB KRA/ORA to PNG conversions.
+There are 2 settings that control the external programs called to export files from the source images. These are disabled by default, and must only be enabled after you have the programs installed. You must locate the program's path. The arguments pattern or prefix and script folder must also be correct for the called program. Environment variables like `$VAR` (`%VAR%` on Windows) are resolved in the paths here. It's prudent to test the command on one file first before doing many importations in a large project.
 
-There are 3 settings that control the external programs called to export files from the source images. These are disabled by default, and must only be enabled after the you have the programs installed. You must locate the program's path. The arguments pattern must also be correct for the called program.  
-It's prudent to test the command on one file first before doing many importations in a large project.
+1. **Krita Runner**: for images and animations from KRA/KRZ files
+2. **OpenRaster Converter**: for images from ORA files
 
-1. **OpenRaster Converter**: for images from ORA files
-2. **Krita Image Converter**: for images from KRA/KRZ files
-3. **Krita Animation Exporter**: for animations from KRA/KRZ files
+**It's recommended that you install [Krita] and then enable the Krita Runner option above.** This allows generating animation frames and dealing properly with HDR, non-sRGB color spaces and KRZ files. It also allows converting to formats other than PNG and using the manual image converter. **On Linux, prefer your distro's installation of Krita** (e.g. from `sudo apt install krita` on Ubuntu). You can also click "Use Flatpak Krita" if you installed the Flathub version, but this is less preferable. **Snap and AppImage installations of Krita are not supported** because the `kritarunner` command is not accessible in those.
 
-**It's recommended that the user installs [Krita] and enable the 2nd and 3rd options above.** This allows dealing properly with HDR, non-sRGB color spaces, animations and KRZ files. It also allows converting to formats other than PNG and using the manual image converter.
+The default OpenRaster command uses [LazPaint] to export from ORA. However, enabling this option is not necessary, as Krita (which can also handle ORA files) is used as a fallback if Krita Runner is enabled. So you don't need to install a program like LazPaint, unless you don't have Krita installed and really want to convert ORA to a format other than PNG for some reason.
 
-The Krita command from the 2nd option can also be copied to the 1st option, for ORA files. The default command uses [LazPaint] to export from ORA. However, enabling the 1st option should not be necessary at all, unless you really want to convert ORA to a format other than PNG for some reason.
+Since importation is synchronous, a timeout is used to kill the process if it takes too long to finish. This time is per file processed (and per frame when animated). If you have issues with slow conversions being interrupted too early, you may increase this value or use `-1` to disable the timeout.
 
-The command included for the animation exporter will use Krita to generate each frame separately at the output path. Krita appends a numeric suffix to the filename to differentiate frames.
-
-Since importation is synchronous, a timeout is used to kill the process if it takes too long to finish. This time is per file processed. If you have issues with slow conversions being interrupted too early, you may increase this value or use `-1` to disable the timeout.
-
-**`⚠️ Important`**
-:   Due to [a bug in Krita](https://bitbucket.org/alfish/kraster-importer-for-unity/issues/1) (still not fixed as of v5.2.11), **if Krita was already running when called to do the conversion, it will hang forever**. This can cause Unity to freeze during asset (re)importation, until you **close Krita** or the timeout is reached. To workaround this, **set up a second Krita installation**, separate from what you normally use. For example: on Linux, set up both a Flatpak and a non-Flatpak installation and use one to work and the other for the plugin; on Windows, set up a portable installation for the plugin.
+This External Program mode is not required if using only simple sRGB KRA/ORA to PNG conversions in static images.
 
 
 ---
