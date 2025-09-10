@@ -34,6 +34,7 @@ You may want to also check these other assets: [Unity Asset Store]
 ## [Manual Image Conversion]
 ## [User Preferences]
 ## [How to Uninstall]
+## [Upgrade Guide]
 
 
 [importation]: ./KRasterImporter.md
@@ -41,6 +42,7 @@ You may want to also check these other assets: [Unity Asset Store]
 [Manual Image Conversion]: ./ImageConverterTool.md
 [User Preferences]: ./KRasterSettings.md
 [How to Uninstall]: ./Uninstalling.md
+[Upgrade Guide]: ./Upgrading.md
 
 [Krita]: https://krita.org/
 [Issue Tracker]: https://bitbucket.org/alfish/kraster-importer-for-unity/issues
