@@ -16,7 +16,7 @@ Because of a necessary namespace change, **your previous .kra/.krz/.ora IMPORT S
 2. Locate every `*.kra.meta`, `*.krz.meta` and `*.ora.meta` file in your project's assets. With the settings above, these should be text files, not binary. If not, try reimporting assets.
 3. Replace the number below on all these files. For example, you can use VSCode's Search view (or the equivalent in your IDE) to find and replace text in files across the whole project.
 
-Search for the number -`701934305` and replace this line:
+Search for the number `-701934305` and replace this line:
 ```yaml
   script: {fileID: -701934305, guid: 043f56a1911ade618a683298c33b36ce, type: 3}
 ```

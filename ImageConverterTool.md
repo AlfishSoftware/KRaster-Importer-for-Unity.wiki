@@ -11,7 +11,7 @@ Quick Conversion
 Simply right-click assets and go to **Convert Image** > **To _(format)_ image here** to quickly generate images next to them on the same folder.  
 You can pick one of these formats: **Krita** (.kra), **EXR**, **OpenRaster** (.ora) or **PNG**.
 
-![Example of quickly converting an AVIF file to PNG in Unity's Project window](./ManualConverter-quick.src.webp)
+![Example of quickly converting an AVIF file to PNG in Unity's Project window](img/ManualConverter-quick.src.webp)
 
 
 Advanced Image Converter Tool
@@ -23,7 +23,7 @@ The fields in the window are explained below.
 
 When done, click **Convert** to make Krita convert the images (make sure Krita is not open). You can also click **Simulate** first to see which files would be converted.
 
-![Example of batch converting images by glob patters in Unity using the advanced image converter tool](./ManualConverter-window-formats.src.webp)
+![Example of batch converting images by glob patters in Unity using the advanced image converter tool](img/ManualConverter-window-formats.src.webp)
 
 
 ### Generate At
@@ -59,7 +59,7 @@ Tags can help you decide based on the `[Purpose]` and `Disadvantages!` of the fo
 
 Each line in this field is a path to a source image to be converted. Paths are relative to the project's root folder.
 
-![The advanced batch image converter tool window, showing buttons to add source image paths](./ManualConverter-window-buttons.src.webp)
+![The advanced batch image converter tool window, showing buttons to add source image paths](img/ManualConverter-window-buttons.src.webp)
 
 Add one or more image paths to the list manually, or pick by browsing or from the selection, by clicking the buttons. You can pick any image file that Krita can open.
 

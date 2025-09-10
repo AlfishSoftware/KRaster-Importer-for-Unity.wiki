@@ -5,7 +5,7 @@ With this plugin, any .kra, .krz and .ora files in your project will be recogniz
 You can see their preview in the Project window.  
 Whenever you edit any of those files externally, it will be reimported automatically.
 
-![Imported Source Image Assets in Unity Project Views][Figure 1]
+![Imported Source Image Assets in Unity Project Views](img/Project-Thumbnails.src.webp)
 
 Note that this importer works in two modes that can be used interchangeably. The appropriate mode will be chosen automatically to maximize performance on [importation].
 
@@ -25,9 +25,6 @@ If you like this, please consider posting a [review].
 
 You may want to also check these other assets: [Unity Asset Store]
 
-
-[Figure 1]: ./ImportedAssets-Project.src.webp
-[Figure 2]: ./KRaster-Remove.src.webp
 
 ---
 ## [Source Image Import Settings]
