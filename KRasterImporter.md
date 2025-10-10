@@ -1,6 +1,8 @@
 Source Image Import Settings
 ===
 
+> 🔒 All features here are unavailable in the [free demo], except for the [preview area]. You can [upgrade] to unlock all features.
+
 This defines how to import source images from your project's "Assets" folder into the Unity Editor.  
 Select one or more image files in the Project window so that the import settings appear in the Inspector.  
 Enable the desired import method, then click **Apply**.
@@ -247,8 +249,11 @@ The preview area can be configured in the [preferences]. It shows info about the
 ## [Home](./Home.md)
 
 
+[preview area]: #markdown-header-preview-area
 [preferences]: ./KRasterSettings.md
 
+[free demo]: https://assetstore.unity.com/packages/slug/338348
+[upgrade]: https://assetstore.unity.com/packages/slug/227895
 [Krita]: https://krita.org/
 [preset]: https://docs.unity3d.com/2022.3/Documentation/Manual/Presets.html
 [Texture Importer]: https://docs.unity3d.com/2022.3/Documentation/Manual/class-TextureImporter.html

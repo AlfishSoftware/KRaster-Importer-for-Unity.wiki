@@ -1,8 +1,10 @@
 Manual Image Conversion
 ===
 
-If [Krita] is enabled in the [User Preferences], you can convert between most image formats directly from Unity.  
-This is very useful to quickly make Krita files for editing, or to convert formats unsupported by Unity (that Krita can open) to a format like PNG or EXR for importation.
+If **Krita Runner** is enabled in the [User Preferences], you can convert between most image formats directly from Unity.  
+This is very useful to quickly make [Krita] files for editing, or to convert formats unsupported by Unity (that Krita can open) to a format like PNG or EXR for importation.
+
+Even when Krita Runner is not enabled, you can always extract a PNG from KRA/ORA files, which is very fast.
 
 
 Quick Conversion
@@ -10,12 +12,15 @@ Quick Conversion
 
 Simply right-click assets and go to **Convert Image** > **To _(format)_ image here** to quickly generate images next to them on the same folder.  
 You can pick one of these formats: **Krita** (.kra), **EXR**, **OpenRaster** (.ora) or **PNG**.
+> 🔒 In the [free demo], you can only convert KRA/ORA files to PNG because Krita Runner is unavailable. You can [upgrade] to unlock all features.
 
 ![Example of quickly converting an AVIF file to PNG in Unity's Project window](img/ManualConverter-quick.src.webp)
 
 
 Advanced Image Converter Tool
 ---
+
+> 🔒 This feature is not available in the [free demo]. You can [upgrade] to unlock all features.
 
 You can also use a tool to make advanced batch conversions with full flexibility. Go to the **Assets** menu > **Convert Image** > **Advanced Image Converter...** to show the utility.
 
@@ -74,3 +79,5 @@ You can also use glob wildcards `?`, `*` and `**`. Picking a folder will add a g
 [the Generate At field in the importer]: ./KRasterImporter.md#markdown-header-generate-file
 
 [Krita]: https://krita.org/
+[free demo]: https://assetstore.unity.com/packages/slug/338348
+[upgrade]: https://assetstore.unity.com/packages/slug/227895

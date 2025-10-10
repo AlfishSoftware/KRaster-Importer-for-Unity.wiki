@@ -1,7 +1,8 @@
-User Preferences: KRaster Importer
+User Preferences
 ===
 
-To display the user preferences for this plugin in Unity, click on the **Edit** menu > **Preferences...** > **KRaster Importer** section.
+To display the user preferences for this plugin in Unity, click on the **Edit** menu > **Preferences...** > **KRaster Importer** section (or **KRaster Previewer** in the [free demo]).
+> 🔒 Most features here are not available in the [free demo]. You can [upgrade] to unlock all features.
 
 You can hover the mouse on any field to show a tooltip with its explanation.
 
@@ -45,6 +46,7 @@ Preview Filter
 ---
 
 The [resampling filter] to use in previews. Filters are sorted by complexity, so you can try a simpler filter if you experience slowness.
+> 🔒 In the [free demo], only 2 filters are available (Point and Linear), and as a simpler implementation which doesn't fix outline artifacts on images with transparency. You can [upgrade] to unlock the improved filters.
 
 
 CPU Processing (Slow)
@@ -57,6 +59,8 @@ Do not enable this unless GPU processing has issues for some reason. Parallel op
 ## [Home](./Home.md)
 
 
+[free demo]: https://assetstore.unity.com/packages/slug/338348
+[upgrade]: https://assetstore.unity.com/packages/slug/227895
 [inspecting source images]: ./KRasterImporter.md
 [resampling filter]: ./KRasterImporter.md#markdown-header-resampling-filter
 

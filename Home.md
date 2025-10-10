@@ -1,12 +1,14 @@
 KRaster Importer
 ===
 
-With [this plugin], any [Krita] (.kra, .krz) and [OpenRaster] (.ora) files in your project will be recognized as **Source Image** assets.  
-Whenever you edit any of those files externally, it will be reimported automatically.
-
+Any [Krita] (.kra, .krz) and [OpenRaster] (.ora) files in your project will be recognized as **Source Image** assets.  
 You can see their preview in the Project window:
 
 ![Imported Source Image Assets in Unity Project Views](img/Project-Thumbnails.src.webp)
+
+> 🔒 On **KRaster Previewer** (the [free demo]), only the [preview] and [extract PNG] features are available. You can [upgrade] to unlock the importer and all other features.
+
+With the [auto-importer][upgrade] plugin, whenever you edit any of those files externally, it will be reimported automatically.
 
 This importer works in two modes that can be used interchangeably. The appropriate mode will be chosen automatically to maximize performance on [importation].
 
@@ -42,9 +44,12 @@ You may want to also check these other assets: [Unity Asset Store]
 [How to Uninstall]: ./Uninstalling.md
 [Upgrade Guide]: ./Upgrading.md
 
-[this plugin]: https://assetstore.unity.com/packages/slug/227895
 [Krita]: https://krita.org/
 [OpenRaster]: https://en.wikipedia.org/wiki/OpenRaster
+[free demo]: https://assetstore.unity.com/packages/slug/338348
+[preview]: ./KRasterImporter.md#markdown-header-preview-area
+[extract PNG]: ./ImageConverterTool.md#markdown-header-quick-conversion
+[upgrade]: https://assetstore.unity.com/packages/slug/227895
 [Issue Tracker]: https://bitbucket.org/alfish/kraster-importer-for-unity/issues
 [Unity Discussions]: https://discussions.unity.com/u/alfish
 [review]: https://assetstore.unity.com/packages/slug/227895#reviews
