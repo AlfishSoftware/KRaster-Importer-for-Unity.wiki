@@ -12,7 +12,8 @@ Quick Conversion
 
 Simply right-click assets and go to **Convert Image** > **To _(format)_ image here** to quickly generate images next to them on the same folder.  
 You can pick one of these formats: **Krita** (.kra), **EXR**, **OpenRaster** (.ora) or **PNG**.
-> 🔒 In the [free demo], you can only convert KRA/ORA files to PNG because Krita Runner is unavailable. You can [upgrade] to unlock all features.
+> [!IMPORTANT]
+> In the [free demo], you can only convert KRA/ORA files to PNG because Krita Runner is unavailable. You can [upgrade] to unlock all features.
 
 ![Example of quickly converting an AVIF file to PNG in Unity's Project window](img/ManualConverter-quick.src.webp)
 
@@ -20,7 +21,8 @@ You can pick one of these formats: **Krita** (.kra), **EXR**, **OpenRaster** (.o
 Advanced Image Converter Tool
 ---
 
-> 🔒 This feature is not available in the [free demo]. You can [upgrade] to unlock all features.
+> [!IMPORTANT]
+> This feature is not available in the [free demo]. You can [upgrade] to unlock all features.
 
 You can also use a tool to make advanced batch conversions with full flexibility. Go to the **Assets** menu > **Convert Image** > **Advanced Image Converter...** to show the utility.
 

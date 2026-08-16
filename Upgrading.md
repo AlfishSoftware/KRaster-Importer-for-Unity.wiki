@@ -8,7 +8,8 @@ Be sure to also check the [changelog] for details.
 Upgrading to v0.4.0 from a previous version
 ---
 
-⚠️ **THIS VERSION IS A MAJOR BREAKING CHANGE! DO NOT UPGRADE WITHOUT A BACKUP OF YOUR PROJECT!**
+> [!WARNING]
+> **THIS VERSION IS A MAJOR BREAKING CHANGE! DO NOT UPGRADE WITHOUT A BACKUP OF YOUR PROJECT!**
 
 Because of a necessary namespace change, **your previous .kra/.krz/.ora IMPORT SETTINGS WILL BE LOST if you just upgrade**! To keep your settings, do the following.
 

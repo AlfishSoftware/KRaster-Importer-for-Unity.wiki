@@ -1,7 +1,8 @@
 Source Image Import Settings
 ===
 
-> 🔒 All features here are unavailable in the [free demo], except for the [preview area]. You can [upgrade] to unlock all features.
+> [!IMPORTANT]
+> All features here are unavailable in the [free demo], except for the [preview area]. You can [upgrade] to unlock all features.
 
 This defines how to import source images from your project's "Assets" folder into the Unity Editor.  
 Select one or more image files in the Project window so that the import settings appear in the Inspector.  

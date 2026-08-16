@@ -6,7 +6,8 @@ You can see their preview in the Project window:
 
 ![Imported Source Image Assets in Unity Project Views](img/Project-Thumbnails.src.webp)
 
-> 🔒 On **KRaster Previewer** (the [free demo]), only the [preview] and [extract PNG] features are available. You can [upgrade] to unlock the importer and all other features.
+> [!IMPORTANT]
+> On **KRaster Previewer** (the [free demo]), only the [preview] and [extract PNG] features are available. You can [upgrade] to unlock the importer and all other features.
 
 With the [auto-importer][upgrade] plugin, whenever you edit any of those files externally, it will be reimported automatically.
 
