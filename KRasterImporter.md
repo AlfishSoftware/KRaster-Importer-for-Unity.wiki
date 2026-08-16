@@ -246,11 +246,11 @@ The preview area can be configured in the [preferences]. It shows info about the
 
 
 ---
-## [Home](./Home.md)
+## [Home](./Home)
 
 
-[preview area]: #markdown-header-preview-area
-[preferences]: ./KRasterSettings.md
+[preview area]: #preview-area
+[preferences]: ./KRasterSettings
 
 [free demo]: https://assetstore.unity.com/packages/slug/338348
 [upgrade]: https://assetstore.unity.com/packages/slug/227895

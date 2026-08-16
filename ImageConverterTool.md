@@ -72,11 +72,11 @@ You can also use glob wildcards `?`, `*` and `**`. Picking a folder will add a g
 
 
 ---
-## [Home](./Home.md)
+## [Home](./Home)
 
 
-[User Preferences]: ./KRasterSettings.md
-[the Generate At field in the importer]: ./KRasterImporter.md#markdown-header-generate-file
+[User Preferences]: ./KRasterSettings
+[the Generate At field in the importer]: ./KRasterImporter#generate-file
 
 [Krita]: https://krita.org/
 [free demo]: https://assetstore.unity.com/packages/slug/338348

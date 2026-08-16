@@ -37,18 +37,18 @@ You may want to also check these other assets: [Unity Asset Store]
 ## [Upgrade Guide]
 
 
-[importation]: ./KRasterImporter.md
-[Source Image Import Settings]: ./KRasterImporter.md
-[Manual Image Conversion]: ./ImageConverterTool.md
-[User Preferences]: ./KRasterSettings.md
-[How to Uninstall]: ./Uninstalling.md
-[Upgrade Guide]: ./Upgrading.md
+[importation]: ./KRasterImporter
+[Source Image Import Settings]: ./KRasterImporter
+[Manual Image Conversion]: ./ImageConverterTool
+[User Preferences]: ./KRasterSettings
+[How to Uninstall]: ./Uninstalling
+[Upgrade Guide]: ./Upgrading
 
 [Krita]: https://krita.org/
 [OpenRaster]: https://en.wikipedia.org/wiki/OpenRaster
 [free demo]: https://assetstore.unity.com/packages/slug/338348
-[preview]: ./KRasterImporter.md#markdown-header-preview-area
-[extract PNG]: ./ImageConverterTool.md#markdown-header-quick-conversion
+[preview]: ./KRasterImporter#preview-area
+[extract PNG]: ./ImageConverterTool#quick-conversion
 [upgrade]: https://assetstore.unity.com/packages/slug/227895
 [Issue Tracker]: https://bitbucket.org/alfish/kraster-importer-for-unity/issues
 [Unity Discussions]: https://discussions.unity.com/u/alfish

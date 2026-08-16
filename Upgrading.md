@@ -36,8 +36,8 @@ Note that if you were generating images/animations as separate files, the output
 You'll also need to go to User Preferences and set your [configuration] again, including enabling Krita.
 
 ---
-## [Home](./Home.md)
+## [Home](./Home)
 
 
 [changelog]: https://assetstore.unity.com/packages/slug/227895#releases
-[configuration]: ./KRasterSettings.md
+[configuration]: ./KRasterSettings

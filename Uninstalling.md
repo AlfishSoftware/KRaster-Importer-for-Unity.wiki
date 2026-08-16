@@ -7,4 +7,4 @@ This means that, to uninstall it, you use the Package Manager:
 ![KRaster Importer can be removed from Unity's Package Manager](img/KRaster-Remove.src.webp)
 
 ---
-## [Home](./Home.md)
+## [Home](./Home)

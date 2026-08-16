@@ -56,13 +56,13 @@ Do not enable this unless GPU processing has issues for some reason. Parallel op
 
 
 ---
-## [Home](./Home.md)
+## [Home](./Home)
 
 
 [free demo]: https://assetstore.unity.com/packages/slug/338348
 [upgrade]: https://assetstore.unity.com/packages/slug/227895
-[inspecting source images]: ./KRasterImporter.md
-[resampling filter]: ./KRasterImporter.md#markdown-header-resampling-filter
+[inspecting source images]: ./KRasterImporter
+[resampling filter]: ./KRasterImporter#resampling-filter
 
 [Krita]: https://krita.org/
 [your distro's installation of Krita]: https://docs.krita.org/en/user_manual/getting_started/installation.html#linux
